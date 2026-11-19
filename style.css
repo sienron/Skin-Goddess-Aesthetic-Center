@@ -9219,7 +9219,7 @@ body:not(.profile-ready) .mobile-nav-profile {
   }
 }
 
-/* ===== MyAppointments.html ===== */
+/* ===== Customer appointments ===== */
 .my-appointments-main {
   width: min(920px, calc(100% - 32px));
   margin: 0 auto;

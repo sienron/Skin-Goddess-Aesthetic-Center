@@ -74,7 +74,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   const selectedSuggestionIds = new Set();
 
   const pageLinks = [
-    { phrases: ['my appointments', 'appointments page', 'appointment page', 'appointments'], href: '/MyAppointments.html' },
+    { phrases: ['my appointments', 'appointments page', 'appointment page', 'appointments'], href: '/UserAccount.html#appointments' },
     { phrases: ['appointment booking', 'booking page', 'book an appointment', 'book now'], href: '/UserAppointment.html' },
     { phrases: ['account page', 'my account'], href: '/UserAccount.html' },
     { phrases: ['services page', 'services'], href: '/ServicesPage.html' },

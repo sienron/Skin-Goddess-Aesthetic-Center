@@ -127,7 +127,7 @@
                 enableCustomerProfileNavigation();
             } else if (role === 'admin' && profileDropdown) {
                 profileDropdown.querySelectorAll(
-                    'a[href="UserAccount.html"], a[href="MyAppointments.html"]'
+                    'a[href^="UserAccount.html"]'
                 ).forEach((link) => link.remove());
                 const dashboardLink = document.createElement('a');
                 dashboardLink.href = '/AdminDashboard.html';

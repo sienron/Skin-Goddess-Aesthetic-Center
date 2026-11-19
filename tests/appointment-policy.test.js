@@ -674,7 +674,6 @@ test('booking summary, terms, and cancellation forms describe the confirmed refu
     'Registration.html',
     'appointment-summary.js',
     'AppointmentSummary.html',
-    'MyAppointments.html',
     'AestheticianAppointmentPage.html',
     'StaffAppointmentPage.html'
   ];
@@ -683,7 +682,7 @@ test('booking summary, terms, and cancellation forms describe the confirmed refu
   assert.match(content[0], /deposits are refundable only/i);
   assert.match(content[1], /deposits are refundable only/i);
   assert.match(content[2], /deposits are refundable only/i);
-  assert.match(content[4], /24 hours or less.*not refundable/i);
+  assert.match(content[3], /24 hours or less.*not refundable/i);
   assert.doesNotMatch(content[2], /reservation deposit is non-refundable/i);
 });
 

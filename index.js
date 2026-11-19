@@ -206,7 +206,6 @@ app.use(async (req, res, next) => {
 const protectedPages = [
   { path: '/UserAccount.html', roles: ['client', 'admin', 'aesthetician', 'inventory_officer', 'finance_officer', 'staff'] },
   { path: '/UserAppointment.html', roles: ['client'] },
-  { path: '/MyAppointments.html', roles: ['client'] },
   { path: '/UserDashboard.html', roles: ['client'] },
 
   { path: '/AestheticianAppointmentPage.html', roles: ['aesthetician', 'staff'] },
