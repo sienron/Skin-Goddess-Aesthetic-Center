@@ -65,6 +65,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     ["AdminTreatmentHistory.html", "Treatment History", "icons/staff-content.svg"],
     ["AdminInventoryManagement.html", "Inventory", "icons/staff-inventory.svg"],
     ["AdminInventoryTransactions.html", "Stock Transaction Log", "icons/finance-transactions.svg"],
+    ["FinanceDashboard.html", "Dashboard", "icons/finance-dashboard.svg"],
     ["FinancesTransactions.html#income", "Income", "icons/finance-transactions.svg"],
     ["FinancesTransactions.html#ledger", "Transaction Ledger", "icons/finance-transactions.svg"],
     ["FinanceExpenses.html", "Expenses", "icons/finance-expenses.svg"],
@@ -77,7 +78,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   const groups = [
     { label: "Appointments", icon: "icons/staff-appointments.svg", pages: links.slice(1, 4) },
     { label: "Inventory", icon: "icons/staff-inventory.svg", pages: links.slice(4, 6) },
-    { label: "Finance", icon: "icons/finance-transactions.svg", pages: links.slice(6, 10) },
+    { label: "Finance", icon: "icons/finance-transactions.svg", pages: links.slice(6, 11) },
   ];
 
   function makeLink([href, label, icon], child = false) {
@@ -155,7 +156,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   groups.forEach((group) => {
     nav.appendChild(groupElement(group, group.label === "Finance" ? financeViews : null));
   });
-  links.slice(10).forEach((page) => nav.appendChild(makeLink(page)));
+  links.slice(11).forEach((page) => nav.appendChild(makeLink(page)));
 
   function refreshActiveLinks() {
     nav.querySelectorAll("a.um-nav-link").forEach((link) => {
@@ -185,12 +186,12 @@ document.addEventListener("DOMContentLoaded", async () => {
     financeLabel.textContent = "Finance";
     const financeItems = document.createElement("ul");
     financeItems.className = "admin-mobile-nav-submenu";
-    financeItems.append(...links.slice(6, 10).map(makeMobileItem));
+    financeItems.append(...links.slice(6, 11).map(makeMobileItem));
     financeGroup.append(financeLabel, financeItems);
     mobileLinks.replaceChildren(
       ...links.slice(0, 6).map(makeMobileItem),
       financeGroup,
-      ...links.slice(10).map(makeMobileItem),
+      ...links.slice(11).map(makeMobileItem),
     );
   }
 
